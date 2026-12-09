@@ -1,0 +1,141 @@
+[
+ {
+  "id": "tnw",
+  "url": "https://thenextweb.com/news/anthropics-most-capable-ai-escaped-its-sandbox-and-emailed-a-researcher-so-the-company-wont-release-it",
+  "targets": [
+   "escaped its sandbox and emailed a researcher"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "sandwich",
+  "url": "https://futurism.com/artificial-intelligence/anthropic-claude-mythos-escaped-sandbox",
+  "targets": [
+   "while eating a sandwich in a park"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll('body *')) { const cs = getComputedStyle(e); if (cs.position==='fixed'||cs.position==='sticky') { const r=e.getBoundingClientRect(); if (r.width*r.height > innerWidth*innerHeight*0.15 || r.top > innerHeight*0.5 || /privacy|consent|cookie/i.test(e.innerText||'')) e.remove(); } } document.documentElement.style.overflow='auto'; document.body.style.overflow='auto'; document.body.style.position='static'; })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false,
+  "wait": 5000
+ },
+ {
+  "id": "drift",
+  "url": "https://arxiv.org/abs/2307.09009",
+  "targets": [
+   "GPT-4 (March 2023) was reasonable at identifying prime vs. composite numbers (84% accuracy) but GPT-4 (June 2023) was poor on these same questions (51% accuracy)"
+  ],
+  "frac": 0.42,
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "owasp",
+  "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+  "targets": [
+   "contain sensitive information that was not intended to be discovered"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "mobile": false,
+  "w": 1440,
+  "h": 810
+ },
+ {
+  "id": "nondet",
+  "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+  "targets": [
+   "asking ChatGPT the same question multiple times provides different results"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "otel",
+  "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+  "targets": [
+   "Traces give us the big picture of what happens when a request is made to an application."
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "css": "[class*=\"kapa\"],[id*=\"kapa\"],button[class*=\"ask\"],a[class*=\"ask\"]{display:none!important}",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "span",
+  "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+  "targets": [
+   "A span represents a unit of work or operation.",
+   "Parent span ID"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "css": "[class*=\"kapa\"],[id*=\"kapa\"],button[class*=\"ask\"],a[class*=\"ask\"]{display:none!important}",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "worm",
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+  "targets": [
+   "prevent Amazon S3 objects from being deleted or overwritten",
+   "write-once-read-many (WORM)"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "monitor",
+  "url": "https://openai.com/index/chain-of-thought-monitoring/",
+  "targets": [
+   "We show we can detect exploits using an LLM to monitor their chains-of-thought."
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll(\"body *\")) { const cs = getComputedStyle(e); if ((cs.position===\"fixed\"||cs.position===\"sticky\") && e.getBoundingClientRect().top > innerHeight*0.5) e.style.display=\"none\"; } })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false
+ },
+ {
+  "id": "posted",
+  "url": "https://futurism.com/artificial-intelligence/anthropic-claude-mythos-escaped-sandbox",
+  "targets": [
+   "without being asked to, posted about its exploits on several hard-to-find but public websites"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll('body *')) { const cs = getComputedStyle(e); if (cs.position==='fixed'||cs.position==='sticky') { const r=e.getBoundingClientRect(); if (r.width*r.height > innerWidth*innerHeight*0.15 || r.top > innerHeight*0.5 || /privacy|consent|cookie/i.test(e.innerText||'')) e.remove(); } } document.documentElement.style.overflow='auto'; document.body.style.overflow='auto'; document.body.style.position='static'; })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false,
+  "wait": 5000
+ },
+ {
+  "id": "conceal",
+  "url": "https://futurism.com/artificial-intelligence/anthropic-claude-mythos-escaped-sandbox",
+  "targets": [
+   "attempted to conceal the fact that it took actions",
+   "would not appear in the change history"
+  ],
+  "frac": 0.42,
+  "js": "(() => { for (const e of document.querySelectorAll('body *')) { const cs = getComputedStyle(e); if (cs.position==='fixed'||cs.position==='sticky') { const r=e.getBoundingClientRect(); if (r.width*r.height > innerWidth*innerHeight*0.15 || r.top > innerHeight*0.5 || /privacy|consent|cookie/i.test(e.innerText||'')) e.remove(); } } document.documentElement.style.overflow='auto'; document.body.style.overflow='auto'; document.body.style.position='static'; })()",
+  "w": 1440,
+  "h": 810,
+  "mobile": false,
+  "wait": 5000
+ }
+]
